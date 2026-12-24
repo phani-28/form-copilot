@@ -1,4 +1,3 @@
-@'
 # Form Copilot
 
 Local-assisted autofill CLI for standard HTML/portal forms using Playwright over Chrome DevTools Protocol (CDP) and an encrypted profile vault (`cryptography.fernet` + `keyring`).
