@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Form Copilot - Local Test Form</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; background: #111; color: #eee; }
+    label { display: block; margin-top: 14px; font-weight: 600; }
+    input, select { width: 100%; padding: 8px; margin-top: 4px; background: #222; color: #fff; border: 1px solid #444; border-radius: 4px; }
+    button { margin-top: 20px; padding: 10px 16px; }
+  </style>
+</head>
+<body>
+  <h2>Mock Application Form</h2>
+  <form onsubmit="event.preventDefault(); alert('Mock submit blocked - test passed!');">
+    <label for="cname">Candidate Name</label>
+    <input id="cname" type="text" />
+
+    <label for="email">Email Address</label>
+    <input id="email" type="email" />
+
+    <label for="mobile">Mobile Number</label>
+    <input id="mobile" type="tel" />
+
+    <label for="dob">Date of Birth</label>
+    <input id="dob" type="date" />
+
+    <label for="city">District / City</label>
+    <input id="city" type="text" />
+
+    <label for="state">State</label>
+    <input id="state" type="text" />
+
+    <label for="pin">Pin Code</label>
+    <input id="pin" type="text" />
+
+    <label for="pwd">Password (bot must skip this)</label>
+    <input id="pwd" type="password" />
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

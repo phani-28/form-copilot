@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.vault
+*.enc
+profiles/
+browser_data/
+*.log
+.env
