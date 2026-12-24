@@ -16,11 +16,14 @@ Local-assisted autofill CLI for standard HTML/portal forms using Playwright over
 '@ | Set-Content -Encoding UTF8 README.md
 @'
 
+@'
+
 ## Vault Workflow
-- Unlock to draft: `python -m form_copilot.vault edit` (edit `profiles/my_profile.json`)
-- Seal and wipe draft: `python -m form_copilot.vault seal`
-- Seal and keep draft: `python -m form_copilot.vault seal --keep-draft`
+- Unlock to draft: `$env:PYTHONPATH = "src"; python -m form_copilot.vault edit` (edit `profiles/my_profile.json`)
+- Seal and wipe draft: `$env:PYTHONPATH = "src"; python -m form_copilot.vault seal`
+- Seal and keep draft: `$env:PYTHONPATH = "src"; python -m form_copilot.vault seal --keep-draft`
 '@ | Add-Content README.md
+git status --short
 git add README.md
 git commit -m "docs: document vault edit and seal CLI commands"
 git push
